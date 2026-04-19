@@ -1,0 +1,113 @@
+/*font link*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap');
+
+/*Common CSS Start*/
+:root{
+  --or:#FD511A;
+  --bl:#000000;
+  --gr:#21B573;
+  --wh:#ffffff;
+  --bg:#F0FFF0;
+  --pop:"Poppins", sans-serif;
+  --rob:"Roboto", sans-serif;
+}
+
+body {
+  font-family: var(--pop);
+  font-size: 16px;
+  font-weight:400;
+  color: var(--bl);
+}
+/*Common CSS end*/
+
+/*header start*/
+header{
+  background-color: var(--bg);
+  padding: 17px 0;
+}
+.cnav{}
+
+.logo{}
+
+.logo img{}
+
+.logo h1{
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--bl);
+}
+
+.menu ul li a{
+  padding:0 15px !important;
+  color: var(--bl) !important;
+}
+
+.menu ul li a:hover{
+  color: var(--or) !important;
+}
+
+.btn_cm {
+  font-family: var(--rob);
+  background-color:var(--gr);
+  color:var(--wh);
+  border-radius: 33px;
+}
+
+.btn_sign{
+  margin-left: 25px;
+  padding:12px 28px;
+}
+
+.btn_cm:hover {
+  background-color:var(--or);
+  color:var(--wh);
+}
+
+.btn_cm:active {
+  background-color:var(--or)!important;
+  color:var(--wh)!important;
+}
+
+/*header end*/
+00
+/*hero start*/
+
+.hero{
+  background-color: var(--bg);
+  padding-bottom: 65px;
+}
+
+.h_text{
+  }
+
+.h_p1{
+  color: var(--or);
+}        
+
+.hh1{
+  margin:10px 40px 20px 0;
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--bl);
+  line-height: 70px;
+}
+
+.hh1 span{
+  color: var(--gr);
+}
+
+.h_p2{
+  margin:0 0 15px;
+  line-height:36px;
+}
+
+.btn_started{
+  padding: 12px 36px;
+}
+
+.h_img{}
+
+.h_img img{}
+
+/*hero end*/

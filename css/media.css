@@ -1,0 +1,131 @@
+/* Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px){ 
+    
+    /*header start*/
+    header {
+        padding: 10px 0;}
+
+    .logo img{
+        width:60px;}  
+        
+    .logo h1{
+        font-size:20px;}
+
+    .menu ul li a {
+      padding: 5px 5px 0 !important;}
+
+    .btn_sign{
+      margin-left:0;}
+
+/*header end*/
+
+/*hero start*/
+   
+.hero{
+    padding-bottom: 60px;}
+
+    .h_text{
+        margin: 30px 0 0;
+        text-align: center;}
+
+    .hh1{
+        margin: 10px 0 20px;
+        font-size: 35px;
+        line-height: 45px;}
+
+    .h_p2{
+        margin: 0 0 15px;
+        line-height: 25px;}
+
+    .h_img{
+        margin: 0;}
+/*hero end*/
+
+}
+
+
+/*Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) and (max-width: 767.98px) { 
+    
+/*header start*/
+    header {
+        padding: 10px 0;}
+
+    .menu ul li a {
+      padding: 5px 5px 0 !important;}
+
+    .btn_sign{
+      margin-left:0;}
+/*header end*/
+
+/*hero start*/
+    
+    .hero{
+    padding-bottom: 60px;}
+
+    .h_text{
+        text-align: center;
+        margin: 30px 0 0;}
+
+    .hh1{
+        margin: 10px 70px 20px;
+        font-size: 35px;
+        line-height: 45px;}
+
+    .h_p2{
+        margin: 0 50px 15px;
+        line-height: 25px;}
+
+    .h_img{
+        margin: 0 50px;}
+/*hero end*/         
+}
+
+ /*Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+/*header start*/
+    header {
+        padding: 10px 0;}
+
+    .menu ul li a {
+      padding: 5px 5px 0 !important;}
+
+    .btn_sign{
+      margin-left:0;}
+
+/*header end*/
+
+/*hero start*/
+   .h_text{
+        text-align: center;
+        margin: 30px 0 0;}
+
+    .hh1{
+        margin: 10px 150px 20px;
+        font-size: 40px;
+        line-height: 55px;}
+
+    .h_p2{
+        margin: 0 110px 15px;
+        line-height: 30px;}
+
+    .h_img{
+        margin: 0 60px;}
+}
+/*hero end*/ 
+
+    
+     
+
+/*Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) and (max-width: 1199.98px) {
+        }
+
+/*Extra large devices (large desktops, 1200px and up)*/
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+        }
+       
+
+/*Extra Extra large devices (Extra large desktops, 1400px and up)*/
+@media (min-width: 1400px) {
+        }
